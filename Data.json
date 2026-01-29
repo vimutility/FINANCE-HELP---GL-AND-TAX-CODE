@@ -1,0 +1,317 @@
+[
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5262110020-BUILDINGS-CONTRACTOR",
+    "Tax code": "GO- GST-18%, ITC(NIL%)",
+    "Remarks": "Repair & maintenance to Buildings"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5262110030-BUILDINGS-GUEST HOUSE",
+    "Tax code": "GO- GST-18%, ITC(NIL%)",
+    "Remarks": "Repair & maintenance to Guest Houses"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261100030-PLANT & MACHINERY-AMC",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "AMC/CAMC charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261100010-PLANT & MACHINERY-MATERIAL",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Purchase of spares/materials for Plant"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261100020-PLANT & MACHINERY-CONTRACTOR",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "PMCC contract, Fire engine and other equipment maintenance contracts, Any other Repair, purchases includes installation, civil works, and any other maintance works at plant"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5262110010-BUILDINGS-MATERIAL",
+    "Tax code": "GO- GST-18%, ITC(NIL%)",
+    "Remarks": "Purchases of materials/spares for building"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261100070-PLANT & MACHINERY-AMC ( PM Module)",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "AMC/CAMC in PM Module"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261300020-EQP & APPLIANCES-CONTRACTOR",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Repair & maintenance to Appliance like TV, AC and portable equipment"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261300030-EQP & APP-GUEST HOUSE",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Repair & maintenance to Appliance like TV, AC and portable equipment at Guest house"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261200020-LPG CYLINDERS-CONTRACTOR",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Direct cylinder related exp like STP, Hot repair, Re painting and external TPI at HR/ STP"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261300010-EQP & APPLIANCES-MATERIAL",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Purchases of spares for Appliance like TV, AC and portable equipment at Guest house"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5263100020-FURN & FIXTURE-CONTRACTOR",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Repair & Maintenance to furniture"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261300040-EQP & APPLIANCES-AMC",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "AMC/CAMC charges for small equipment and appliances like AC, TV and portable equipment"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5263100010-FURN & FIXTURE-MATERIAL",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Purchase of spares for furniture & fixtures"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "REPAIR & MAINTENANCE EXPENSES",
+    "GL Code": "5261200010-LPG CYLINDERS-MATERIAL",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Direct cylinder related exp like paint, or any other cylinders spares"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "COMMUNICATION EXPENSES",
+    "GL Code": "5290700010-COMMUNICATION EXP-POSTAGE & TELEGRAM",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Post & Courier charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "COMMUNICATION EXPENSES",
+    "GL Code": "5290700050-COMMUNICATION EXP-WIRELESS CHARGES",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Wireless walkie talkie charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "COMMUNICATION EXPENSES",
+    "GL Code": "5290700020-COMMUNICATION EXP-TELEPHONE CHARGES-OFFICE",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "TELEPHONE CHARGES"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "PRINTING/STATIONERY CHARGES",
+    "GL Code": "5290800010-PRINTING EXPENSES",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "A4 size papers, and registers and other printing like SOP's"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "PRINTING/STATIONERY CHARGES",
+    "GL Code": "5290800020-STATIONARY ITEMS",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Other stationeries like pens, pencils etc"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "PRINTING/STATIONERY CHARGES",
+    "GL Code": "5290800035-XEROX/PRINTER-CARTRIDGES",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "CARTRIDGES purchases"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "PRINTING/STATIONERY CHARGES",
+    "GL Code": "5290800040-PRN & STN-OTHERS",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Any other items like handwash, soaps and cleaning items."
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "ELECTRICITY/WATER CHARGES",
+    "GL Code": "5290900010-ELECTRICITY CHGS-REF/PIPLN/MKTNG",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Plant electricity charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "ELECTRICITY/WATER CHARGES",
+    "GL Code": "5290900020-ELECTRICITY CHARGES-TOWNSHIP",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Township electricity charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "ELECTRICITY/WATER CHARGES",
+    "GL Code": "5290900030-WATER CHARGES-TOWNSHIP",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Township Water charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "ELECTRICITY/WATER CHARGES",
+    "GL Code": "5290900040-WATER CHARGES-REF/PPL/MKTG",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Plant water charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "SECURITY EXPENSES",
+    "GL Code": "5291600050-SECURITY FORCE EXPENSES-ARMED GUARDS (RCM)",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Armed guards (Home & Others)"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "SECURITY EXPENSES",
+    "GL Code": "5291600070-SECURITY FORCE EXPENSES-OTHERS (RCM)",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "DGR Security, Normal home guards"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "HANDLING EXPENSES",
+    "GL Code": "5291900010-HANDLING EXPENSES-GRASS CUTTING/GARDENING",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Grass cutting, gardening charges only"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "HANDLING EXPENSES",
+    "GL Code": "5291900020-HANDLING EXPENSES-OTHERS",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Other handling charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "HANDLING EXPENSES",
+    "GL Code": "5292000020-HANDLING EXPENSES-PACKED PRODUCTS-LPG",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "BP Handling charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "OTHER CHARGES",
+    "GL Code": "5292600030-CONSULTANT FEES",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "3 rd parties consultancy fee including any type of audit including electricity audit, safety audit."
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "OTHER CHARGES",
+    "GL Code": "5292600130-TESTING/INSPECTION CHARGES",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Any type of testing & inspection charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "OTHER CHARGES",
+    "GL Code": "5292600160-ISO CERTIFICATION EXPENSES",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Any ISO/certification charges"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "TRANSPORTATIONS CHARGES",
+    "GL Code": "5270240600-ROAD FREIGHT ON SALES (RCM)",
+    "Tax code": "GI- GST-5%, ITC(100%)",
+    "Remarks": "ROAD FREIGHT ON SALES (RCM)"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "TRANSPORTATIONS CHARGES",
+    "GL Code": "5270240720-ROAD FREIGHT ON STOCK TRANSFERS (RCM)",
+    "Tax code": "GI- GST-5%, ITC(100%)",
+    "Remarks": "Cylinders Transportation (RCM)"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "SALES/PROMOTION EXPENSES",
+    "GL Code": "5291800050-SALES PROM EXP-ADVERTISEMENT & SPONSORSHIP (RCM)",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Adviertisement and Sponsorship (RCM)"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "SALES/PROMOTION EXPENSES",
+    "GL Code": "5291800050-SALES PROM EXP-OTHERS",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "OTHER SALES PROM EXP (RCM)"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "Car/Taxi hiring Charges",
+    "GL Code": "5290600062-CAR HIRE CHARGES FOR TRAINING (RCM)",
+    "Tax code": "GE- GST-5%, ITC(NIL%)",
+    "Remarks": "Car hire for training (RCM)"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "Car/Taxi hiring Charges",
+    "GL Code": "5290600140-LOCAL TECH/DELEGATES/CONSULTANTS (RCM)",
+    "Tax code": "GE- GST-5%, ITC(NIL%)",
+    "Remarks": "Car hire to consultants & 3rd parties (RCM)"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "Car/Taxi hiring Charges",
+    "GL Code": "5292300030-OTHER HIRE CHARGES - CAR/JEEPS (RCM)",
+    "Tax code": "GE- GST-5%, ITC(NIL%)",
+    "Remarks": "Other Taxi/Car Hiring charges (RCM)"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "ADVOCATE FEES",
+    "GL Code": "5292600020-LEGAL FEES-ADVOCATES (RCM)",
+    "Tax code": "GR- GST-18%, ITC(100%)",
+    "Remarks": "Payment to advocates (RCM)"
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "STAFF WELFARE EXPENSES",
+    "GL Code": "5284300020-STAFF WELF-OTHER CANTEEN EXPENSES",
+    "Tax code": "GE- GST-5%, ITC(NIL%)",
+    "Remarks": "Providing snacks, food and Bevrages "
+  },
+  {
+    "Department": "LPG",
+    "Nature of Expenses": "STAFF WELFARE EXPENSES",
+    "GL Code": "5284400150-STAFF WELF-OTHER EXPENSES- OFFICERS",
+    "Tax code": "GE- GST-5%, ITC(NIL%)",
+    "Remarks": "Providing snacks, food and Bevrages "
+  },
+  {
+    "Department": "Law",
+    "Nature of Expenses": "STAFF WELFARE EXPENSES",
+    "GL Code": "5284400150-STAFF WELF-OTHER EXPENSES- OFFICERS",
+    "Tax code": "GE- GST-5%, ITC(NIL%)",
+    "Remarks": "Providing snacks, food and Bevrages "
+  }
+]

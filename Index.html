@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>GL and Tax Code Identifier</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 6px;
+      text-align: left;
+    }
+    select, input {
+      width: 100%;
+      padding: 4px;
+    }
+    th {
+      background: #f2f2f2;
+    }
+    .controls {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 10px;
+      gap: 10px;
+    }
+    .controls input {
+      width: 200px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h3>GL and Tax Code Identifier</h3>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="Keyword search...">
+  <button id="clearFilters">Clear All</button>
+</div>
+
+<table id="table"></table>
+
+<script>
+let originalData = [];
+let filters = {};
+let searchKeyword = "";
+
+fetch("Data.json")
+  .then(res => res.json())
+  .then(json => {
+    originalData = [
+      Object.keys(json[0]),
+      ...json.map(obj => Object.values(obj))
+    ];
+    buildTable();
+  });
+
+function buildTable() {
+  const table = document.getElementById("table");
+  table.innerHTML = "";
+
+  const headers = originalData[0];
+
+  /* -------- Header Row -------- */
+  const headerRow = document.createElement("tr");
+  headers.forEach(h => {
+    const th = document.createElement("th");
+    th.textContent = h;
+    headerRow.appendChild(th);
+  });
+  table.appendChild(headerRow);
+
+  /* -------- Filter Row -------- */
+  const filterRow = document.createElement("tr");
+  headers.forEach((_, colIndex) => {
+    const th = document.createElement("th");
+    const select = document.createElement("select");
+    select.dataset.col = colIndex;
+
+    select.onchange = function () {
+      filters[colIndex] = this.value;
+      updateTable();
+    };
+
+    th.appendChild(select);
+    filterRow.appendChild(th);
+  });
+  table.appendChild(filterRow);
+
+  /* -------- Search & Clear -------- */
+  const searchInput = document.getElementById("search");
+  searchInput.oninput = function () {
+    searchKeyword = this.value.toLowerCase();
+    updateTable();
+  };
+
+  const clearBtn = document.getElementById("clearFilters");
+  clearBtn.onclick = function () {
+    filters = {};
+    searchKeyword = "";
+    searchInput.value = "";
+    updateTable();
+  };
+
+  updateTable();
+}
+
+function updateTable() {
+  const table = document.getElementById("table");
+  const headers = originalData[0];
+
+  /* Remove old data rows */
+  while (table.rows.length > 2) {
+    table.deleteRow(2);
+  }
+
+  /* Apply filters */
+  const filteredRows = originalData.slice(1).filter(row => {
+    const matchesFilters = Object.keys(filters).every(col =>
+      !filters[col] || row[col] == filters[col]
+    );
+    const matchesSearch = !searchKeyword || row.some(cell =>
+      String(cell).toLowerCase().includes(searchKeyword)
+    );
+    return matchesFilters && matchesSearch;
+  });
+
+  /* Update dropdowns (DEPENDENT) */
+  table.querySelectorAll("select").forEach(select => {
+    const col = select.dataset.col;
+    const selected = filters[col] || "";
+
+    const values = [...new Set(
+      filteredRows.map(r => r[col]).filter(v => v !== undefined && v !== "")
+    )];
+
+    select.innerHTML = `<option value="">All</option>`;
+    values.forEach(v => {
+      const opt = document.createElement("option");
+      opt.value = v;
+      opt.textContent = v;
+      select.appendChild(opt);
+    });
+
+    select.value = selected;
+  });
+
+  /* Render data rows */
+  filteredRows.forEach(row => {
+    const tr = document.createElement("tr");
+    row.forEach(cell => {
+      const td = document.createElement("td");
+      td.textContent = cell ?? "";
+      tr.appendChild(td);
+    });
+    table.appendChild(tr);
+  });
+}
+</script>
+
+</body>
+</html>
